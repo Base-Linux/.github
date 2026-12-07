@@ -22,8 +22,3 @@
 | **`x86-64-v4`** | Skylake-X / Zen 4 ve sonrası (AVX-512) | 🟢 Aktif (12s Döngü) |
 
 ---
-
-### 🛠️ Hızlı Başlangıç & Bağlantılar
-* 📖 [Kurulum ve Break Paket Yöneticisi Rehberi](#)
-* 🐛 [Hata Bildir veya Paket İste](../../issues)
-* 💬 [Topluluk ve Destek Kanalları](#)
